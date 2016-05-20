@@ -26,7 +26,22 @@
 
 6. Go to the "Deploy" tab.
 
-7. For CLI deployments: Follow the instructions to login to Heroku, clone the repo you just deployed, and make a commit, and deploy.
+7. Clone the Heroku repo so that you can do local development and deployment:
 
+    *Login to Heroku*
+
+    ```
+    $ heroku login
+    ```
+   
+    *Clone your app source code to your local machine*
+
+    ```
+    $ heroku git:clone -a <your-app-name>
+    $ cd <your-app-name>
+    ```
+
+8. Test it out!
+    
 
 ###Client Side changes
