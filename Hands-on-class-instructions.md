@@ -1,4 +1,12 @@
-###Heroku Set up
+###Heroku Set up (you should have done this before the class)
+
+1. Create Heroku account.
+
+2. Add credit card (for mLab add on).
+
+3. Download CLI.
+
+4. Run the command `heroku login` in terminal and enter your creds to test.
 
 ###Deploy Parse Server
 
