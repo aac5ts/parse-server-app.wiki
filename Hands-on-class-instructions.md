@@ -27,7 +27,7 @@
 6. Go to the "Deploy" tab.
 
 7. Clone the parse-server-app repo so that you can do local development:
-    > NOTE: There is a way to do steps 7 and 8 together using the Heroku CLI, but it seems to not work...)
+    > NOTE: There is a way to do steps 8 and 9 together using the Heroku CLI, but it seems to not work...)
 
     1. Go to the [main page of this repo](https://github.com/aac5ts/parse-server-app).
     
