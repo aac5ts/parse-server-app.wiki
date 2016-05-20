@@ -1,1 +1,5 @@
-#Just follow the steps
+###Heroku Set up
+
+###Deploy Parse Server
+
+###Client Side changes
