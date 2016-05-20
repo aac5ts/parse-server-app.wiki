@@ -26,22 +26,48 @@
 
 6. Go to the "Deploy" tab.
 
-7. Clone the Heroku repo so that you can do local development and deployment:
+7. Clone the parse-server-app repo so that you can do local development:
+    > NOTE: There is a way to do steps 7 and 8 together using the Heroku CLI, but it seems to not work...)
 
-    *Login to Heroku*
-
-    ```
-    $ heroku login
-    ```
-   
-    *Clone your app source code to your local machine*
-
-    ```
-    $ heroku git:clone -a <your-app-name>
-    $ cd <your-app-name>
-    ```
-
-8. Test it out!
+    1. Go to the [main page of this repo](https://github.com/aac5ts/parse-server-app).
     
+    2. Hit `Clone or Download` and copy the URL.
+    
+    3. On the command line, navigate to where you want to clone the repo, then:
+        ```
+        $ git clone <repo-url>
+        $ cd parse-server-app
+        ```
+        *The repo should be here now.*
+8. Set up deployments - you have 2 options: `Heroku Git CLI` and `Github`.
+
+    **Heroku Git CLI**
+    1. Add Heroku as a remote to your local git repo:
+        
+        ```
+        $ heroku git:remote -a <your-app-name>
+        $ git remote -v
+        ```
+      *You should see your Heroku remote in the list*
+
+    2. Make a change to your code to test deployment. Navigate to base directory of your local repo. Open the file `index.js` in a text editor of your choice. On line `36` change the message that is displayed on the landing page of your Parse Server. Maybe change it to `"Welcome to <your name>'s Parse Server!"`
+
+    3. Commit your changes:
+
+        ```
+        $ git add .
+        $ git commit -m "your commit message here"
+        ```
+
+    4. Deploy your changes to Heroku by pushing your committed changes to the `master` branch of your `heroku` remote:
+
+       ```
+       $ git push heroku master
+       ```
+      *You should see the console output from the build*
+
+    5. Once the build succeeds, make sure it worked. Go to `http://<your-app-name>.herokuapp.com`. You should see the landing page with your updated message.
+
+   
 
 ###Client Side changes
