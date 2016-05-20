@@ -1,4 +1,4 @@
-###Heroku Set up (you should have done this before the class)
+###Heroku Set-up
 
 1. Create Heroku account.
 
