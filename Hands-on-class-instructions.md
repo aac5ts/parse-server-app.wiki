@@ -20,7 +20,5 @@
 
 7. For CLI deployments: Follow the instructions to login to Heroku, clone the repo you just deployed, and make a commit, and deploy.
 
-8.
-
 
 ###Client Side changes
