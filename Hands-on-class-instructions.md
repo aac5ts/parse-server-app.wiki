@@ -1,4 +1,4 @@
-###Heroku Set-up
+###Heroku Set-up (pre-work)
 
 1. Create Heroku account.
 
@@ -22,7 +22,15 @@
 
 5. Hit "View". You should see a message "Welcome to your Parse Server!".
 
+###Test it out
+
 5. Back in Heroku, hit "Manage".
+
+6. Go to the provided Parse test page. You should be able to click through the steps.
+
+7. Check out the Parse.Objects that were created behind the scenes. Heroku dash board, click on the mLab add on. You should see the Object classes, and you should see the `GameScore` object that was created when you clicked through the test steps.
+
+###Group Chat
 
 6. Go to the "Deploy" tab.
 
