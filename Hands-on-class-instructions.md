@@ -49,7 +49,7 @@
         *The repo should be here now.*
 8. Set up deployments - you have 2 options: `Heroku Git CLI` and `Github`.
 
-    [**Heroku CLI Deployment**]()
+    [**Heroku CLI Deployment**](https://github.com/aac5ts/parse-server-app/wiki/Heroku-CLI-deployment-set-up)
 
     [**GitHub Deployment**](https://github.com/aac5ts/parse-server-app/wiki/GitHub-deployment-set-up) 
 
