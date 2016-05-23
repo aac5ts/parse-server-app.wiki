@@ -6,6 +6,11 @@
 
     ```
     $ git remote add <pick a remote name> <url of remote repo you just created>
+    $ git remote -v
+    ```
+    *You should see your new remote in the list*    
+
+    ```
     $ git push -u <remote name> master
     ```
     *You should see your code in Github in your new remote repo.*
