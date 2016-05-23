@@ -11,7 +11,7 @@
 3. Commit your changes:
 
     ```
-    $ git add 
+    $ git add .
     $ git commit -m "your commit message here"
     ```
 
