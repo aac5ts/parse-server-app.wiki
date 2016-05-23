@@ -23,3 +23,5 @@
      *You should see the console output from the build*
 
 5. Once the build succeeds, make sure it worked. Go to `http://<your-app-name>.herokuapp.com`. You should see the landing page with your updated message.
+
+6. Later, you should probably create your own remote for your code. (Other than the Heroku remote, and other than my repo)
