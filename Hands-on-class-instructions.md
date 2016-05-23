@@ -16,7 +16,7 @@
 
 2. Fill in an app name.
 
-3. Change the server name to match your app name. Leave all other defaults for now.
+3. Change the server url to match your app name. It should look like `https://<your-app-name>.herokuapp.com/`. Leave all other defaults for now.
 
 4. Hit "Deploy for free". Wait a bit.
 
@@ -24,9 +24,9 @@
 
 ###Test it out
 
-5. Back in Heroku, hit "Manage".
+5. Back in Heroku, hit "Manage App".
 
-6. Go to the provided Parse test page. You should be able to click through the steps.
+6. Go to the provided Parse test page at `https://<your-app-name>.herokuapp.com/test`. You should be able to click through the steps.
 
 7. Check out the Parse.Objects that were created behind the scenes. Heroku dash board, click on the mLab add on. You should see the Object classes, and you should see the `GameScore` object that was created when you clicked through the test steps.
 
