@@ -30,7 +30,7 @@
 
 7. Check out the Parse.Objects that were created behind the scenes. Heroku dash board, click on the mLab add on. You should see the Object classes, and you should see the `GameScore` object that was created when you clicked through the test steps.
 
-###Group Chat
+###Set up Heroku deployment
 
 6. Go to the "Deploy" tab.
 
@@ -49,35 +49,9 @@
         *The repo should be here now.*
 8. Set up deployments - you have 2 options: `Heroku Git CLI` and `Github`.
 
-    **Heroku Git CLI**
-    1. Add Heroku as a remote to your local git repo:
-        
-        ```
-        $ heroku git:remote -a <your-app-name>
-        $ git remote -v
-        ```
-      *You should see your Heroku remote in the list*
+    [**Heroku CLI Deployment**]()
 
-    2. Make a change to your code to test deployment. Navigate to base directory of your local repo. Open the file `index.js` in a text editor of your choice. On line `36` change the message that is displayed on the landing page of your Parse Server. Maybe change it to `"Welcome to <your name>'s Parse Server!"`
+    [**GitHub Deployment**](https://github.com/aac5ts/parse-server-app/wiki/GitHub-deployment-set-up) 
 
-    3. Commit your changes:
-
-        ```
-        $ git add .
-        $ git commit -m "your commit message here"
-        ```
-
-    4. Deploy your changes to Heroku by pushing your committed changes to the `master` branch of your `heroku` remote:
-
-       ```
-       $ git push heroku master
-       ```
-      *You should see the console output from the build*
-
-    5. Once the build succeeds, make sure it worked. Go to `http://<your-app-name>.herokuapp.com`. You should see the landing page with your updated message.
+###Group Chat
     
-    **Github deployment**
-  
-    
-
-###Client Side changes
