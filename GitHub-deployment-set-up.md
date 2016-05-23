@@ -12,7 +12,7 @@
 
 4. Connect your new remote to Heroku. In the Heroku dashboard for your app, under `Deploy`, select `Github - Connect to GitHub`. Search for your new remote repo, and click `Connect` when it pops up. You can now use either *Manual* or *Automatic* deploys.
         
-    **Manual**
+    **Manual - Recommended**
         
     When you push changes from your local repo to this remote - you can then hit `Deploy Branch` from the `Deploy` page in the Heroku dashboard. This will deploy the specified branch to Heroku.
         
