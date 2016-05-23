@@ -64,3 +64,7 @@
 4. Now, commit your change, deploy to Heroku, and see if it works!
 
 5. Chat away!
+
+###Challenge
+
+Try to create a "who's online" functionality. Get creative!
