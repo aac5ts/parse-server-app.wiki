@@ -14,6 +14,8 @@
 
     [![Deploy](https://www.herokucdn.com/deploy/button.svg)](https://heroku.com/deploy)
 
+    You many have to login to your Heroku account
+
 2. Fill in an app name.
 
 3. Change the server url to match your app name. It should look like `http://<your-app-name>.herokuapp.com/parse`. Leave all other defaults for now.
