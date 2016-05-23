@@ -54,4 +54,13 @@
     [**GitHub Deployment**](https://github.com/aac5ts/parse-server-app/wiki/GitHub-deployment-set-up) 
 
 ###Group Chat
-    
+
+1. Try out your group chat! Go to `https://<your-app-name>.herokuapp.com/home`.
+
+2. Did it work? No? Good! We still have work to do.
+
+3. Take a look at the file `app.js`. You are missing your parse server URL. Fill in your url: `https://<your-app-name>.herokuapp.com/parse`. It should match the server URL config var you set up in Heroku.
+
+4. Now, commit your change, deploy to Heroku, and see if it works!
+
+5. Chat away!
