@@ -16,7 +16,7 @@
 
 2. Fill in an app name.
 
-3. Change the server url to match your app name. It should look like `https://<your-app-name>.herokuapp.com/parse`. Leave all other defaults for now.
+3. Change the server url to match your app name. It should look like `http://<your-app-name>.herokuapp.com/parse`. Leave all other defaults for now.
 
 4. Hit "Deploy for free". Wait a bit.
 
@@ -24,7 +24,7 @@
 
 ###Test it out
 
-5. Go to the provided Parse test page at `https://<your-app-name>.herokuapp.com/test`. You should be able to click through the steps.
+5. Go to the provided Parse test page at `http://<your-app-name>.herokuapp.com/test`. You should be able to click through the steps.
 
 6. Back in Heroku, hit "Manage App".
 
