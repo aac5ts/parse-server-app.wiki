@@ -1,10 +1,10 @@
 1. Add Heroku as a remote to your local git repo:
         
-        ```
-        $ heroku git:remote -a <your-app-name>
-        $ git remote -v
-        ```
-      *You should see your Heroku remote in the list*
+    ```
+    $ heroku git:remote -a <your-app-name>
+    $ git remote -v
+    ```
+   *You should see your Heroku remote in the list*
 
 2. Make a change to your code to test deployment. Navigate to base directory of your local repo. Open the file `index.js` in a text editor of your choice. On line `36` change the message that is displayed on the landing page of your Parse Server. Maybe change it to `"Welcome to <your name>'s Parse Server!"`
 
