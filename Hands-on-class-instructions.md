@@ -24,11 +24,11 @@
 
 ###Test it out
 
-5. Back in Heroku, hit "Manage App".
+5. Go to the provided Parse test page at `https://<your-app-name>.herokuapp.com/test`. You should be able to click through the steps.
 
-6. Go to the provided Parse test page at `https://<your-app-name>.herokuapp.com/test`. You should be able to click through the steps.
+6. Back in Heroku, hit "Manage App".
 
-7. Check out the Parse.Objects that were created behind the scenes. Heroku dash board, click on the mLab add on. You should see the Object classes, and you should see the `GameScore` object that was created when you clicked through the test steps.
+7. Check out the Parse.Objects that were created behind the scenes. Heroku dashboard, click on the mLab add on. You should see the Object classes, and you should see the `GameScore` object that was created when you clicked through the test steps.
 
 ###Set up Heroku deployment
 
